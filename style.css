@@ -402,9 +402,8 @@ body {
     font-size: 2rem;
     margin-bottom: 1rem;
 }
-
 .footer-brand p {
-    color: #b0b0b0;
+    color: white;
     margin-bottom: 1.5rem;
     line-height: 1.7;
 }
